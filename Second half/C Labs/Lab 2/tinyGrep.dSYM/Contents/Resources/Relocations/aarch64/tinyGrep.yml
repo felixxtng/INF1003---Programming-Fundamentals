@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/felix/Desktop/INF1003 - Programming Fundamentals/Second half/C Labs/Lab 2/tinyGrep'
+relocations:     []
+...
